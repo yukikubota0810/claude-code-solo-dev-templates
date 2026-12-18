@@ -1,0 +1,63 @@
+# [Project name] — one-line description
+
+[Two or three sentences: what this project is, who it's for, and what "done" looks like.]
+Stack: [e.g. Laravel 12 / PHP 8.3 / Pest / MySQL]
+Source of truth for specs, in priority order: `docs/DECISIONS.md` → `docs/spec/` → this file.
+
+---
+
+## Never
+
+Things the AI must not do, no matter what the task says.
+
+- Do not touch production data or the production server directly.
+- Do not send anything outside this machine (emails, webhooks, API calls to real services) unless I approve it.
+- Do not delete files, branches or records without asking.
+- Do not add a new dependency without saying why.
+- Do not call external services directly from controllers. Go through `[App\Services\...]`.
+
+## Keep consistent
+
+Things that must match across the whole project.
+
+- One topic = one source-of-truth file. If two files say the same thing, link instead of copying.
+- Any commit that changes a spec, the environment or a convention also updates the matching file in `docs/`.
+- Design tokens, button labels and date formats follow `[path/to/design-system]`. Deliberate exceptions go in the "Overrides" section below.
+- When you change a screen, update the help/manual for that screen in the same commit.
+- Error messages show the next step ("Transfer ownership to another member first"), not just "You can't".
+
+## Rules
+
+How work is done here.
+
+- TDD: write one failing test for one behavior, confirm it fails, then implement. Run `[./vendor/bin/pest]`.
+- Before work starts, there is a ticket. Put the ticket ID (e.g. `ABC-13`) in the commit message and the PR title.
+- Log what you did in `WORK_LOG.md` under today's date.
+- Ask me one question at a time. Wait for the answer before asking the next one.
+- When a session gets long, write a handoff note and stop.
+
+## Ask me first
+
+Stop and write "Waiting for approval" on the ticket before any of these:
+
+- Deploying to production
+- Anything involving money (payments, refunds, plan changes)
+- Deleting data
+- Sending anything to the outside world
+- Signing up for or changing a paid service
+
+Everything else: go ahead, and tell me what you did.
+
+---
+
+## Overrides
+
+Where this project intentionally differs from the shared conventions.
+
+- [e.g. Brand color: stone instead of sage]
+
+## Local development
+
+- Start: `[command]`
+- Tests: `[command]`
+- URL: `[http://project.test]`
