@@ -3,7 +3,7 @@
 > Free sample chapter from **Claude Code for Solo Developers** by Yuki (Homie Bridge LLC).
 > Full guide: https://homiebridge.gumroad.com/l/claude-code-solo-dev
 
-I have used Claude Code every day for more than six months. I run client projects and my own SaaS products side by side, usually with about five sessions open at once.
+I have used Claude Code every day since early 2026. I run client projects and my own SaaS products side by side, usually with about five sessions open at once.
 
 People expect the most useful habit to be a clever prompt or a hidden feature. It isn't. The rule that has done the most work for me is plain and a little boring:
 
@@ -19,7 +19,7 @@ This chapter explains why each rule exists, how I apply it day to day, and the e
 
 Early on, I worked on several products in one long session. It felt efficient. "This pattern from project A would also work in project B" is a natural thought, and the AI happily follows you from one to the other.
 
-Then something went wrong in production. On one of my sister products, a production operation was carried out with the same mental model as the local development data: the same kind of IDs, the same assumptions. The record that got touched belonged to a completely different, unrelated project.
+Then something went wrong in production. While working on one of my sister products, the session and I ran an operation against production using the IDs and assumptions of the local development data. The record we touched belonged to a completely different, unrelated project.
 
 Nothing in the code was "wrong". The context was. Neither I nor the AI noticed that the conversation had quietly crossed from one project into another.
 
@@ -51,7 +51,7 @@ Think of it the way you would with people. If one person is "wearing a different
 
 | Kind of work | Session | Where it works |
 | --- | --- | --- |
-| A new feature or fix with a ticket | One session per ticket | Its own git worktree, named after the ticket and date (for example `AYUMI-sec1213`) |
+| A new feature or fix with a ticket | One session per ticket | Its own git worktree, named after the ticket and date (for example `AYU-53-0714`) |
 | Design discussion | A separate session, no code changes | The main checkout, read-only by habit |
 | Production incident | A fresh session, top model, high effort | The main checkout; anything touching production waits for my approval |
 | Docs, blog posts, release notes | A separate session | Its own branch |
@@ -100,7 +100,7 @@ Make the blog's tag feature generate a safe slug even for Japanese names.
 - Identified the cause of the production 500: Str::slug() returns an
   empty string for Japanese input
 - Implemented Tag::makeSlug(), TDD'd with 3 Pest scenarios (all green)
-- Manually fixed the one affected record in production
+- I fixed the one affected record in production myself
 
 ### Decisions made
 - Fallback is based on an 8-char md5 hash (not random: it needs to be
@@ -119,6 +119,8 @@ Make the blog's tag feature generate a safe slug even for Japanese names.
 
 Notice what is in there: the reason behind each decision. "8-char md5 hash" alone invites the next session to "improve" it to a random string. "Not random: it needs to be reproducible" stops that.
 
+The template in the appendix adds one more section, "Watch out for", for surprises the next session should know about.
+
 ### The prompt to start the next session
 
 ```text
@@ -129,7 +131,7 @@ then confirm the next step with me before you change anything.
 [paste the note]
 ```
 
-That one extra step, summarizing before you switch, makes the information lost by splitting almost negligible.
+That one extra step, summarizing before you switch, keeps what's lost by splitting small.
 
 ---
 
