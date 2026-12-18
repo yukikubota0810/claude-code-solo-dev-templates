@@ -2,10 +2,23 @@
 
 Two free templates I use every day to run client projects and my own SaaS products with about five Claude Code sessions at once.
 
-| File | What it is |
+## Why use these
+
+Claude Code tends to fail in one of two ways: it asks permission for everything, so work stops whenever you look away, or it asks for nothing, so one bad command can reach real users. These templates draw a clear line between the two.
+
+- **Stop being the bottleneck.** Routine work (code on a feature branch, tests, refactors, docs, pull requests) goes ahead without asking you.
+- **Keep the risky things behind your approval.** Production, money, deletion, anything sent to the outside world, and paid services always stop and wait for you.
+- **Leave sessions running.** Approvals happen on the ticket, so you can check in from your laptop or phone, and the decision stays recorded for the next session.
+- **Keep the project consistent across sessions.** Specs, docs and help pages are updated in the same commit as the change, so a new session doesn't work from stale information.
+
+What changed for me after setting this line: work stopped waiting on me for routine steps, I was asked to confirm far less often, and I worried less about what the AI might break.
+
+## What's inside
+
+| File | What it gets you |
 | --- | --- |
-| [`CLAUDE.md.template`](CLAUDE.md.template) | The structure I use for every project: **Never / Keep consistent / Rules / Ask me first** |
-| [`APPROVAL_RULES.md`](APPROVAL_RULES.md) | Where the AI works on its own, and where it must stop and ask you |
+| [`CLAUDE.md.template`](CLAUDE.md.template) | One file that tells every session what it must never do, what must stay consistent, and when to ask you first (**Never / Keep consistent / Rules / Ask me first**) |
+| [`APPROVAL_RULES.md`](APPROVAL_RULES.md) | A default line for what the AI can do alone, so you're asked less often and only about things that matter |
 
 ## How to use
 
@@ -22,7 +35,7 @@ These two files are part of a bigger setup: splitting sessions by project and ta
 
 **[Claude Code for Solo Developers](https://homiebridge.gumroad.com/l/claude-code-solo-dev)** is a 9-chapter PDF guide with a hands-on Laravel repository (a tagged checkpoint for each chapter). Pre-orders also get a handoff-note template and a model cheat sheet right away.
 
-Early-bird price until the full release (by January 31, 2027).
+**$29 early-bird now, $49 after the full release** (by January 31, 2027).
 
 ## About
 

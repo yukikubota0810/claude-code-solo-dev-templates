@@ -14,7 +14,6 @@ Things the AI must not do, no matter what the task says.
 - Do not send anything outside this machine (emails, webhooks, API calls to real services) unless I approve it.
 - Do not delete files, branches or records without asking.
 - Do not add a new dependency without saying why.
-- Do not call external services directly from controllers. Go through `[App\Services\...]`.
 
 ## Keep consistent
 
@@ -30,6 +29,7 @@ Things that must match across the whole project.
 
 How work is done here.
 
+- [Example architecture rule] Call external services through `[App\Services\...]`, never directly from controllers.
 - TDD: write one failing test for one behavior, confirm it fails, then implement. Run `[./vendor/bin/pest]`.
 - Before work starts, there is a ticket. Put the ticket ID (e.g. `ABC-13`) in the commit message and the PR title.
 - Log what you did in `WORK_LOG.md` under today's date.
