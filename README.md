@@ -35,6 +35,8 @@ These two files are part of a bigger setup: splitting sessions by project and ta
 
 **[Claude Code for Solo Developers](https://homiebridge.gumroad.com/l/claude-code-solo-dev)** is a 9-chapter PDF guide with a hands-on Laravel repository (a tagged checkpoint for each chapter). Pre-orders also get a handoff-note template and a model cheat sheet right away.
 
+Read **[Chapter 1: Split sessions by project and by task](sample-chapter-01.md)** free.
+
 **$29 early-bird now, $49 after the full release** (by January 31, 2027).
 
 ## About
